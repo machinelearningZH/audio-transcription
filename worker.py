@@ -257,14 +257,17 @@ if __name__ == "__main__":
 
     model.model.get_prompt = types.MethodType(get_prompt, model.model)
     diarize_model = Pipeline.from_pretrained(
-        "pyannote/speaker-diarization", use_auth_token=os.getenv("HF_AUTH_TOKEN")
+        "pyannote/speaker-diarization@0949b739131820b428f82569d616ba84a1903c11",
+        use_auth_token=os.getenv("HF_AUTH_TOKEN"),
     ).to(torch.device(DEVICE))
 
     if SUMMARIZATION:
         model_name_or_path = "bartowski/Qwen2.5-7B-Instruct-1M-GGUF"
         model_basename = "Qwen2.5-7B-Instruct-1M-Q6_K.gguf"
         model_path = hf_hub_download(
-            repo_id=model_name_or_path, filename=model_basename
+            repo_id=model_name_or_path,
+            filename=model_basename,
+            revision="381ac2097f05bff2f77e7e3864239c11e521c3d3",
         )
 
         # Initialize the Llama instance
@@ -277,7 +280,11 @@ if __name__ == "__main__":
             use_mlock=False,
             verbose=False,
         )
-        encoder = AutoTokenizer.from_pretrained("Qwen/Qwen-7B", trust_remote_code=True)
+        encoder = AutoTokenizer.from_pretrained(
+            "Qwen/Qwen-7B",
+            revision="ef3c5c9c57b252f3149c1408daf4d649ec8b6c85",
+            trust_remote_code=True,
+        )
 
     # Create necessary directories
     for directory in ["data/in/", "data/out/", "data/error/", "data/worker/"]:
