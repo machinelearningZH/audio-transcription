@@ -1,0 +1,251 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/Systran/faster-whisper-large-v3@edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "name": "Systran/faster-whisper-large-v3",
+      "version": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "description": "Transcription with whisperx (\"large-v3\"), on CUDA and CPU. Not pinned in the code: whisperx 3.2.0 takes no revision.",
+      "purl": "pkg:huggingface/Systran/faster-whisper-large-v3@edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/tree/edaa852ec7e145841d8ffdb056a99866b5f0a478"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "name": "config.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a9306624f5ec14270a014b647e5c316b6e03a662c369758d1b90697a7b0655b9"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "preprocessor_config.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "model.bin",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "tokenizer.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6d8cbd7cd0d8d5815e478dac67b85a26bbe77c1f5e0c6d76d1ce2abc0e5f21ca"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "vocabulary.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/Systran/faster-whisper-tiny.en@0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+      "name": "Systran/faster-whisper-tiny.en",
+      "version": "0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+      "description": "whisperx (\"tiny.en\") on Apple silicon, used for diarization and alignment only. Not pinned in the code: whisperx 3.2.0 takes no revision.",
+      "purl": "pkg:huggingface/Systran/faster-whisper-tiny.en@0d3d19a32d3338f10357c0889762bd8d64bbdeba",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny.en/tree/0d3d19a32d3338f10357c0889762bd8d64bbdeba"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "name": "config.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "14b1b421a90349bc551b881461426b561a874049cb9e4c4864f2ca384f6a7cc5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "model.bin",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1a5afae06a4db91c975c9a9d78be5cc110ee4ea022ad57d55492e4550e936b2a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "tokenizer.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "vocabulary.txt",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/mlx-community/whisper-large-v3-mlx@49e6aa286ad60c14352c404340ded53710378a11",
+      "name": "mlx-community/whisper-large-v3-mlx",
+      "version": "49e6aa286ad60c14352c404340ded53710378a11",
+      "description": "Transcription with mlx_whisper on Apple silicon. Not pinned in the code: mlx_whisper 0.4.1 takes no revision.",
+      "purl": "pkg:huggingface/mlx-community/whisper-large-v3-mlx@49e6aa286ad60c14352c404340ded53710378a11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/mlx-community/whisper-large-v3-mlx/tree/49e6aa286ad60c14352c404340ded53710378a11"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "name": "config.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "34982ce6ae286095000f82ae9583b3431639e8b092bf60c961f203745e6500e3"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "weights.npz",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "05ff791ce3630fae47e7c51004e9666204d786246ec07cac6110af768099b40d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/pyannote/speaker-diarization@0949b739131820b428f82569d616ba84a1903c11",
+      "name": "pyannote/speaker-diarization",
+      "version": "0949b739131820b428f82569d616ba84a1903c11",
+      "description": "Speaker diarization pipeline (pyannote.audio). Gated: its files need an accepted licence, so no digests are listed.",
+      "purl": "pkg:huggingface/pyannote/speaker-diarization@0949b739131820b428f82569d616ba84a1903c11",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/pyannote/speaker-diarization/tree/0949b739131820b428f82569d616ba84a1903c11"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/bartowski/Qwen2.5-7B-Instruct-1M-GGUF@381ac2097f05bff2f77e7e3864239c11e521c3d3",
+      "name": "bartowski/Qwen2.5-7B-Instruct-1M-GGUF",
+      "version": "381ac2097f05bff2f77e7e3864239c11e521c3d3",
+      "description": "Summaries (SUMMARIZATION=True), loaded with llama-cpp-python.",
+      "purl": "pkg:huggingface/bartowski/Qwen2.5-7B-Instruct-1M-GGUF@381ac2097f05bff2f77e7e3864239c11e521c3d3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/bartowski/Qwen2.5-7B-Instruct-1M-GGUF/tree/381ac2097f05bff2f77e7e3864239c11e521c3d3"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "name": "Qwen2.5-7B-Instruct-1M-Q6_K.gguf",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "8d689e60d8a4e9595d24435a2e020480b3e1215980e55e3db4d184d19a06df8c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "pkg:huggingface/Qwen/Qwen-7B@ef3c5c9c57b252f3149c1408daf4d649ec8b6c85",
+      "name": "Qwen/Qwen-7B",
+      "version": "ef3c5c9c57b252f3149c1408daf4d649ec8b6c85",
+      "description": "Tokenizer only, for summaries (SUMMARIZATION=True).",
+      "purl": "pkg:huggingface/Qwen/Qwen-7B@ef3c5c9c57b252f3149c1408daf4d649ec8b6c85",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/Qwen/Qwen-7B/tree/ef3c5c9c57b252f3149c1408daf4d649ec8b6c85"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "name": "tokenizer_config.json",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "9d4a57f708b43924364068ff3ae5e4c0aa9cf5bdab23d971a0c8f83137b81f52"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "tokenization_qwen.py",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c9bbb7710bacfaa323d48b8414643d8d7893d174f85f65e83fbc363de271b69a"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "name": "qwen.tiktoken",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "b2b1b8dfb5cc5f024bafc373121c6aba3f66f9a5a0269e243470a1de16a33186"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
